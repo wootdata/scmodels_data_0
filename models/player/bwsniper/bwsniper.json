@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 814,
+							"texid": 0
+						}
+					],
 					"name": "TFsniper",
 					"polys": 814,
 					"verts": 420

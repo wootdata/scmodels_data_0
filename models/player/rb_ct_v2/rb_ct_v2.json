@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2253,
+							"texid": 0
+						}
+					],
 					"name": "bot",
 					"polys": 2253,
 					"verts": 1257

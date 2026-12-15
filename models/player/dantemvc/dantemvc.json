@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2785,
+							"texid": 0
+						}, 
+						{
+							"polys": 228,
+							"texid": 1
+						}
+					],
 					"name": "dante1",
 					"polys": 3013,
 					"verts": 1702
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2664,
+							"texid": 0
+						}
+					],
 					"name": "dante2",
 					"polys": 2664,
 					"verts": 1518
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3133,
+							"texid": 0
+						}
+					],
 					"name": "dante3",
 					"polys": 3133,
 					"verts": 1920
@@ -55,6 +77,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2519,
+							"texid": 0
+						}, 
+						{
+							"polys": 366,
+							"texid": 2
+						}
+					],
 					"name": "dante4",
 					"polys": 2885,
 					"verts": 1620
@@ -65,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2825,
+							"texid": 0
+						}
+					],
 					"name": "dante5",
 					"polys": 2825,
 					"verts": 1510
@@ -75,6 +113,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 640,
+							"texid": 0
+						}, 
+						{
+							"polys": 192,
+							"texid": 1
+						}
+					],
 					"name": "dante6",
 					"polys": 832,
 					"verts": 467
@@ -85,6 +133,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2718,
+							"texid": 2
+						}
+					],
 					"name": "face",
 					"polys": 2718,
 					"verts": 1449
@@ -95,6 +149,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1586,
+							"texid": 3
+						}
+					],
 					"name": "espada",
 					"polys": 1586,
 					"verts": 801

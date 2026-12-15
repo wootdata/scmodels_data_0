@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2233,
+							"texid": 0
+						}, 
+						{
+							"polys": 122,
+							"texid": 1
+						}
+					],
 					"name": "mindflayer",
 					"polys": 2355,
 					"verts": 1216

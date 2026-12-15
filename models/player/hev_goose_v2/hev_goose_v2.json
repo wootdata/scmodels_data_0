@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1070,
+							"texid": 0
+						}, 
+						{
+							"polys": 372,
+							"texid": 1
+						}, 
+						{
+							"polys": 285,
+							"texid": 2
+						}, 
+						{
+							"polys": 324,
+							"texid": 3
+						}, 
+						{
+							"polys": 80,
+							"texid": 4
+						}
+					],
 					"name": "goose_torso",
 					"polys": 2131,
 					"verts": 1085
@@ -35,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 157,
+							"texid": 5
+						}, 
+						{
+							"polys": 122,
+							"texid": 6
+						}
+					],
 					"name": "goose",
 					"polys": 279,
 					"verts": 164
@@ -45,6 +77,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1090,
+							"texid": 0
+						}, 
+						{
+							"polys": 470,
+							"texid": 1
+						}, 
+						{
+							"polys": 44,
+							"texid": 2
+						}, 
+						{
+							"polys": 91,
+							"texid": 6
+						}
+					],
 					"name": "goose_legs",
 					"polys": 1695,
 					"verts": 862

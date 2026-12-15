@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 587,
+							"texid": 0
+						}, 
+						{
+							"polys": 10,
+							"texid": 1
+						}, 
+						{
+							"polys": 230,
+							"texid": 2
+						}
+					],
 					"name": "longded",
 					"polys": 827,
 					"verts": 416

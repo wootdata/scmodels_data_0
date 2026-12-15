@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 935,
+							"texid": 0
+						}
+					],
 					"name": "molly",
 					"polys": 935,
 					"verts": 479
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 132,
+							"texid": 1
+						}
+					],
 					"name": "flag",
 					"polys": 132,
 					"verts": 68

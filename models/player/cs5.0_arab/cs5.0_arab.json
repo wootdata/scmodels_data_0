@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 20,
+							"texid": 0
+						}, 
+						{
+							"polys": 30,
+							"texid": 1
+						}, 
+						{
+							"polys": 106,
+							"texid": 2
+						}, 
+						{
+							"polys": 110,
+							"texid": 3
+						}, 
+						{
+							"polys": 92,
+							"texid": 4
+						}, 
+						{
+							"polys": 140,
+							"texid": 5
+						}, 
+						{
+							"polys": 130,
+							"texid": 6
+						}, 
+						{
+							"polys": 71,
+							"texid": 7
+						}, 
+						{
+							"polys": 32,
+							"texid": 8
+						}
+					],
 					"name": "arab_template_arab",
 					"polys": 731,
 					"verts": 381
@@ -35,11 +73,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 36,
+							"texid": 9
+						}
+					],
 					"name": "arab_template_arab_bomb",
 					"polys": 36,
 					"verts": 20

@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 800,
+							"texid": 0
+						}, 
+						{
+							"polys": 680,
+							"texid": 1
+						}, 
+						{
+							"polys": 441,
+							"texid": 2
+						}
+					],
 					"name": "Player_Model_Reference",
 					"polys": 1921,
 					"verts": 1012

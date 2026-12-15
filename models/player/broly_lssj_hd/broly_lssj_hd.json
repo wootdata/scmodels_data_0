@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3122,
+							"texid": 0
+						}
+					],
 					"name": "base",
 					"polys": 3122,
 					"verts": 1590
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1322,
+							"texid": 0
+						}, 
+						{
+							"polys": 632,
+							"texid": 1
+						}
+					],
 					"name": "head",
 					"polys": 1954,
 					"verts": 1131
@@ -45,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 772,
+							"texid": 0
+						}, 
+						{
+							"polys": 212,
+							"texid": 2
+						}
+					],
 					"name": "legs",
 					"polys": 984,
 					"verts": 529
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 212,
+							"texid": 2
+						}
+					],
 					"name": "clothinside",
 					"polys": 212,
 					"verts": 133

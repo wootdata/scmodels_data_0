@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1998,
+							"texid": 0
+						}
+					],
 					"name": "unknown_neo",
 					"polys": 1998,
 					"verts": 1001

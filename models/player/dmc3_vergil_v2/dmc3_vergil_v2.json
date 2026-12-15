@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 750,
+							"texid": 0
+						}, 
+						{
+							"polys": 412,
+							"texid": 1
+						}, 
+						{
+							"polys": 495,
+							"texid": 2
+						}, 
+						{
+							"polys": 360,
+							"texid": 3
+						}
+					],
 					"name": "dmc3Vergil1",
 					"polys": 2017,
 					"verts": 1069
@@ -35,6 +53,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 872,
+							"texid": 4
+						}, 
+						{
+							"polys": 898,
+							"texid": 5
+						}, 
+						{
+							"polys": 92,
+							"texid": 0
+						}
+					],
 					"name": "dmc3Vergil2",
 					"polys": 1862,
 					"verts": 850

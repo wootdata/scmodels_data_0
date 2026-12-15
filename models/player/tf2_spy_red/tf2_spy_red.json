@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 106,
+							"texid": 0
+						}, 
+						{
+							"polys": 1094,
+							"texid": 1
+						}, 
+						{
+							"polys": 28,
+							"texid": 2
+						}
+					],
 					"name": "spy_head",
 					"polys": 1228,
 					"verts": 658
@@ -35,6 +49,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1211,
+							"texid": 0
+						}, 
+						{
+							"polys": 6,
+							"texid": 1
+						}
+					],
 					"name": "spy_chest",
 					"polys": 1217,
 					"verts": 629
@@ -45,6 +69,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 500,
+							"texid": 0
+						}
+					],
 					"name": "spy_leg",
 					"polys": 500,
 					"verts": 271

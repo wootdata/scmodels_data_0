@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1303,
+							"texid": 0
+						}, 
+						{
+							"polys": 462,
+							"texid": 1
+						}, 
+						{
+							"polys": 1066,
+							"texid": 2
+						}
+					],
 					"name": "sasuke_s",
 					"polys": 2831,
 					"verts": 1515

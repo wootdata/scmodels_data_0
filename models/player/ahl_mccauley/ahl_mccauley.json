@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 284,
+							"texid": 0
+						}, 
+						{
+							"polys": 198,
+							"texid": 1
+						}
+					],
 					"name": "resdog",
 					"polys": 482,
 					"verts": 255

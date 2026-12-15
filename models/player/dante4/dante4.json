@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 500,
+							"texid": 0
+						}, 
+						{
+							"polys": 132,
+							"texid": 1
+						}, 
+						{
+							"polys": 300,
+							"texid": 2
+						}, 
+						{
+							"polys": 790,
+							"texid": 3
+						}, 
+						{
+							"polys": 878,
+							"texid": 4
+						}
+					],
 					"name": "dmc2",
 					"polys": 2600,
 					"verts": 1314

@@ -4,6 +4,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2226,
+							"texid": 0
+						}
+					],
 					"name": "prbody",
 					"polys": 2226,
 					"verts": 1186
@@ -14,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3282,
+							"texid": 0
+						}
+					],
 					"name": "prarms",
 					"polys": 3282,
 					"verts": 1695
@@ -24,6 +36,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3284,
+							"texid": 0
+						}
+					],
 					"name": "prlegs",
 					"polys": 3284,
 					"verts": 1688
@@ -34,6 +52,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2166,
+							"texid": 0
+						}
+					],
 					"name": "prpelvis",
 					"polys": 2166,
 					"verts": 1223
@@ -44,6 +68,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1551,
+							"texid": 0
+						}
+					],
 					"name": "prextras",
 					"polys": 1551,
 					"verts": 863
@@ -54,6 +84,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2631,
+							"texid": 0
+						}
+					],
 					"name": "prwrappers",
 					"polys": 2631,
 					"verts": 1343

@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3548,
+							"texid": 0
+						}, 
+						{
+							"polys": 168,
+							"texid": 1
+						}
+					],
 					"name": "HEAD1",
 					"polys": 3716,
 					"verts": 2009
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2706,
+							"texid": 2
+						}
+					],
 					"name": "manod",
 					"polys": 2706,
 					"verts": 1362
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2706,
+							"texid": 2
+						}
+					],
 					"name": "manoi",
 					"polys": 2706,
 					"verts": 1362
@@ -55,6 +77,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 720,
+							"texid": 2
+						}, 
+						{
+							"polys": 1964,
+							"texid": 3
+						}, 
+						{
+							"polys": 100,
+							"texid": 4
+						}, 
+						{
+							"polys": 168,
+							"texid": 5
+						}, 
+						{
+							"polys": 576,
+							"texid": 6
+						}
+					],
 					"name": "BOTAS",
 					"polys": 3528,
 					"verts": 1815
@@ -65,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3585,
+							"texid": 0
+						}
+					],
 					"name": "HEAD2",
 					"polys": 3585,
 					"verts": 1924
@@ -75,6 +125,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3250,
+							"texid": 2
+						}, 
+						{
+							"polys": 518,
+							"texid": 7
+						}
+					],
 					"name": "body",
 					"polys": 3768,
 					"verts": 1940
@@ -85,6 +145,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1098,
+							"texid": 0
+						}
+					],
 					"name": "OREJAS",
 					"polys": 1098,
 					"verts": 574

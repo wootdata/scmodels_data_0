@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1787,
+							"texid": 0
+						}
+					],
 					"name": "t3",
 					"polys": 1787,
 					"verts": 967
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 112,
+							"texid": 1
+						}
+					],
 					"name": "pero",
 					"polys": 112,
 					"verts": 39
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3369,
+							"texid": 0
+						}
+					],
 					"name": "t1",
 					"polys": 3369,
 					"verts": 1744
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3592,
+							"texid": 2
+						}
+					],
 					"name": "t2",
 					"polys": 3592,
 					"verts": 1652

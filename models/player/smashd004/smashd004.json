@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 516,
+							"texid": 0
+						}, 
+						{
+							"polys": 56,
+							"texid": 1
+						}, 
+						{
+							"polys": 334,
+							"texid": 2
+						}, 
+						{
+							"polys": 382,
+							"texid": 3
+						}, 
+						{
+							"polys": 260,
+							"texid": 4
+						}, 
+						{
+							"polys": 12,
+							"texid": 5
+						}, 
+						{
+							"polys": 88,
+							"texid": 6
+						}
+					],
 					"name": "smash head",
 					"polys": 1648,
 					"verts": 896
@@ -35,6 +65,60 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 245,
+							"texid": 7
+						}, 
+						{
+							"polys": 290,
+							"texid": 8
+						}, 
+						{
+							"polys": 342,
+							"texid": 9
+						}, 
+						{
+							"polys": 122,
+							"texid": 10
+						}, 
+						{
+							"polys": 54,
+							"texid": 11
+						}, 
+						{
+							"polys": 32,
+							"texid": 12
+						}, 
+						{
+							"polys": 12,
+							"texid": 13
+						}, 
+						{
+							"polys": 815,
+							"texid": 14
+						}, 
+						{
+							"polys": 40,
+							"texid": 15
+						}, 
+						{
+							"polys": 393,
+							"texid": 16
+						}, 
+						{
+							"polys": 156,
+							"texid": 17
+						}, 
+						{
+							"polys": 160,
+							"texid": 18
+						}, 
+						{
+							"polys": 100,
+							"texid": 19
+						}
+					],
 					"name": "soldier_player_body",
 					"polys": 2761,
 					"verts": 1485

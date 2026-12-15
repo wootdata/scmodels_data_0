@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1452,
+							"texid": 0
+						}, 
+						{
+							"polys": 56,
+							"texid": 1
+						}, 
+						{
+							"polys": 24,
+							"texid": 2
+						}, 
+						{
+							"polys": 274,
+							"texid": 3
+						}
+					],
 					"name": "bravo_body",
 					"polys": 1806,
 					"verts": 790
@@ -35,6 +53,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 219,
+							"texid": 4
+						}, 
+						{
+							"polys": 196,
+							"texid": 5
+						}, 
+						{
+							"polys": 214,
+							"texid": 6
+						}, 
+						{
+							"polys": 406,
+							"texid": 7
+						}, 
+						{
+							"polys": 24,
+							"texid": 8
+						}, 
+						{
+							"polys": 861,
+							"texid": 9
+						}, 
+						{
+							"polys": 493,
+							"texid": 10
+						}, 
+						{
+							"polys": 2,
+							"texid": 11
+						}
+					],
 					"name": "bravo_head",
 					"polys": 2415,
 					"verts": 1402

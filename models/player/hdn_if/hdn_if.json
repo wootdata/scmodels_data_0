@@ -4,6 +4,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 990,
+							"texid": 0
+						}, 
+						{
+							"polys": 136,
+							"texid": 1
+						}, 
+						{
+							"polys": 406,
+							"texid": 2
+						}, 
+						{
+							"polys": 136,
+							"texid": 3
+						}, 
+						{
+							"polys": 406,
+							"texid": 4
+						}, 
+						{
+							"polys": 540,
+							"texid": 5
+						}, 
+						{
+							"polys": 406,
+							"texid": 6
+						}, 
+						{
+							"polys": 270,
+							"texid": 7
+						}
+					],
 					"name": "head-if",
 					"polys": 3290,
 					"verts": 1723
@@ -14,6 +48,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3438,
+							"texid": 8
+						}
+					],
 					"name": "body-if",
 					"polys": 3438,
 					"verts": 1782
@@ -24,6 +64,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3065,
+							"texid": 8
+						}
+					],
 					"name": "body1_if",
 					"polys": 3065,
 					"verts": 1702
@@ -34,6 +80,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1961,
+							"texid": 8
+						}
+					],
 					"name": "body2-if",
 					"polys": 1961,
 					"verts": 1035
@@ -44,6 +96,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2860,
+							"texid": 9
+						}, 
+						{
+							"polys": 1,
+							"texid": 10
+						}
+					],
 					"name": "hair-if",
 					"polys": 2861,
 					"verts": 1451
@@ -54,6 +116,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 248,
+							"texid": 11
+						}
+					],
 					"name": "acce-if",
 					"polys": 248,
 					"verts": 124

@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 800,
+							"texid": 0
+						}, 
+						{
+							"polys": 22,
+							"texid": 1
+						}, 
+						{
+							"polys": 454,
+							"texid": 2
+						}
+					],
 					"name": "HEV_male_legs_reference",
 					"polys": 1276,
 					"verts": 650
@@ -35,6 +49,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 488,
+							"texid": 3
+						}, 
+						{
+							"polys": 157,
+							"texid": 1
+						}, 
+						{
+							"polys": 324,
+							"texid": 4
+						}, 
+						{
+							"polys": 46,
+							"texid": 0
+						}, 
+						{
+							"polys": 273,
+							"texid": 5
+						}, 
+						{
+							"polys": 1296,
+							"texid": 6
+						}, 
+						{
+							"polys": 2,
+							"texid": 7
+						}
+					],
 					"name": "HEV_male_torso_reference",
 					"polys": 2586,
 					"verts": 1310
@@ -45,6 +89,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 112,
+							"texid": 8
+						}, 
+						{
+							"polys": 56,
+							"texid": 9
+						}, 
+						{
+							"polys": 190,
+							"texid": 2
+						}, 
+						{
+							"polys": 198,
+							"texid": 3
+						}, 
+						{
+							"polys": 30,
+							"texid": 10
+						}
+					],
 					"name": "HEV_helmet_head_reference",
 					"polys": 586,
 					"verts": 329

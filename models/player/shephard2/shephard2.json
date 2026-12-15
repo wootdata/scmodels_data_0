@@ -4,6 +4,40 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 388,
+							"texid": 0
+						}, 
+						{
+							"polys": 176,
+							"texid": 1
+						}, 
+						{
+							"polys": 72,
+							"texid": 2
+						}, 
+						{
+							"polys": 12,
+							"texid": 3
+						}, 
+						{
+							"polys": 64,
+							"texid": 4
+						}, 
+						{
+							"polys": 113,
+							"texid": 5
+						}, 
+						{
+							"polys": 91,
+							"texid": 6
+						}, 
+						{
+							"polys": 46,
+							"texid": 7
+						}
+					],
 					"name": "hgrunt_player_reference",
 					"polys": 962,
 					"verts": 523
@@ -14,6 +48,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 70,
+							"texid": 1
+						}
+					],
 					"name": "mask-interior",
 					"polys": 70,
 					"verts": 59

@@ -20,6 +20,72 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 56,
+							"texid": 0
+						}, 
+						{
+							"polys": 18,
+							"texid": 1
+						}, 
+						{
+							"polys": 135,
+							"texid": 2
+						}, 
+						{
+							"polys": 25,
+							"texid": 3
+						}, 
+						{
+							"polys": 116,
+							"texid": 4
+						}, 
+						{
+							"polys": 12,
+							"texid": 5
+						}, 
+						{
+							"polys": 40,
+							"texid": 6
+						}, 
+						{
+							"polys": 76,
+							"texid": 7
+						}, 
+						{
+							"polys": 8,
+							"texid": 8
+						}, 
+						{
+							"polys": 4,
+							"texid": 9
+						}, 
+						{
+							"polys": 33,
+							"texid": 10
+						}, 
+						{
+							"polys": 31,
+							"texid": 11
+						}, 
+						{
+							"polys": 6,
+							"texid": 12
+						}, 
+						{
+							"polys": 6,
+							"texid": 13
+						}, 
+						{
+							"polys": 3,
+							"texid": 14
+						}, 
+						{
+							"polys": 6,
+							"texid": 15
+						}
+					],
 					"name": "BARNEY-X_Template_Biped1",
 					"polys": 575,
 					"verts": 307

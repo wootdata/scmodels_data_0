@@ -20,6 +20,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 16,
+							"texid": 0
+						}, 
+						{
+							"polys": 120,
+							"texid": 1
+						}, 
+						{
+							"polys": 246,
+							"texid": 2
+						}, 
+						{
+							"polys": 8,
+							"texid": 3
+						}, 
+						{
+							"polys": 66,
+							"texid": 4
+						}, 
+						{
+							"polys": 10,
+							"texid": 5
+						}
+					],
 					"name": "cc",
 					"polys": 466,
 					"verts": 250

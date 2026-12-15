@@ -20,11 +20,151 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 60,
+							"texid": 0
+						}, 
+						{
+							"polys": 41,
+							"texid": 1
+						}, 
+						{
+							"polys": 15,
+							"texid": 2
+						}, 
+						{
+							"polys": 16,
+							"texid": 3
+						}, 
+						{
+							"polys": 14,
+							"texid": 4
+						}, 
+						{
+							"polys": 8,
+							"texid": 5
+						}, 
+						{
+							"polys": 34,
+							"texid": 6
+						}, 
+						{
+							"polys": 24,
+							"texid": 7
+						}, 
+						{
+							"polys": 218,
+							"texid": 8
+						}, 
+						{
+							"polys": 91,
+							"texid": 9
+						}, 
+						{
+							"polys": 165,
+							"texid": 10
+						}, 
+						{
+							"polys": 84,
+							"texid": 11
+						}, 
+						{
+							"polys": 84,
+							"texid": 12
+						}, 
+						{
+							"polys": 166,
+							"texid": 13
+						}, 
+						{
+							"polys": 7,
+							"texid": 14
+						}, 
+						{
+							"polys": 8,
+							"texid": 15
+						}, 
+						{
+							"polys": 370,
+							"texid": 16
+						}
+					],
 					"name": "predatrice2",
 					"polys": 1405,
 					"verts": 756
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 60,
+							"texid": 0
+						}, 
+						{
+							"polys": 41,
+							"texid": 1
+						}, 
+						{
+							"polys": 15,
+							"texid": 2
+						}, 
+						{
+							"polys": 16,
+							"texid": 3
+						}, 
+						{
+							"polys": 14,
+							"texid": 4
+						}, 
+						{
+							"polys": 8,
+							"texid": 5
+						}, 
+						{
+							"polys": 34,
+							"texid": 6
+						}, 
+						{
+							"polys": 24,
+							"texid": 7
+						}, 
+						{
+							"polys": 218,
+							"texid": 8
+						}, 
+						{
+							"polys": 91,
+							"texid": 9
+						}, 
+						{
+							"polys": 165,
+							"texid": 10
+						}, 
+						{
+							"polys": 84,
+							"texid": 11
+						}, 
+						{
+							"polys": 84,
+							"texid": 12
+						}, 
+						{
+							"polys": 166,
+							"texid": 13
+						}, 
+						{
+							"polys": 7,
+							"texid": 14
+						}, 
+						{
+							"polys": 8,
+							"texid": 15
+						}, 
+						{
+							"polys": 370,
+							"texid": 16
+						}
+					],
 					"name": "predatrice2",
 					"polys": 1405,
 					"verts": 756

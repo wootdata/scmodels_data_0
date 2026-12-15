@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 42,
+							"texid": 0
+						}, 
+						{
+							"polys": 197,
+							"texid": 1
+						}, 
+						{
+							"polys": 56,
+							"texid": 2
+						}, 
+						{
+							"polys": 68,
+							"texid": 3
+						}, 
+						{
+							"polys": 149,
+							"texid": 4
+						}, 
+						{
+							"polys": 183,
+							"texid": 5
+						}
+					],
 					"name": "OP4_Tower_Ref",
 					"polys": 695,
 					"verts": 409

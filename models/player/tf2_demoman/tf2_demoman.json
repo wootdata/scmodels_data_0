@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 558,
+							"texid": 0
+						}
+					],
 					"name": "demo",
 					"polys": 558,
 					"verts": 316
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 77,
+							"texid": 1
+						}
+					],
 					"name": "op",
 					"polys": 77,
 					"verts": 58

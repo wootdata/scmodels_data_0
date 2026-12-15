@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2829,
+							"texid": 0
+						}
+					],
 					"name": "ctm_gendarmerie_variantb_head",
 					"polys": 2829,
 					"verts": 1632
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1038,
+							"texid": 1
+						}
+					],
 					"name": "fbi_hand",
 					"polys": 1038,
 					"verts": 539
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2897,
+							"texid": 2
+						}
+					],
 					"name": "ctm_gendarmerie_variantc_up",
 					"polys": 2897,
 					"verts": 1634
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3200,
+							"texid": 3
+						}
+					],
 					"name": "ctm_gendarmerie_variantc_low",
 					"polys": 3200,
 					"verts": 1830
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1982,
+							"texid": 4
+						}
+					],
 					"name": "w_defuser",
 					"polys": 1982,
 					"verts": 1118
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 126,
+							"texid": 5
+						}
+					],
 					"name": "ctm_gendarmerie_variantb_head_2",
 					"polys": 126,
 					"verts": 65

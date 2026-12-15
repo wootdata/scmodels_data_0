@@ -20,6 +20,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 288,
+							"texid": 0
+						}, 
+						{
+							"polys": 168,
+							"texid": 1
+						}, 
+						{
+							"polys": 36,
+							"texid": 2
+						}, 
+						{
+							"polys": 696,
+							"texid": 3
+						}, 
+						{
+							"polys": 24,
+							"texid": 4
+						}, 
+						{
+							"polys": 44,
+							"texid": 5
+						}, 
+						{
+							"polys": 672,
+							"texid": 6
+						}
+					],
 					"name": "HEV_male_torso_reference",
 					"polys": 1928,
 					"verts": 1036

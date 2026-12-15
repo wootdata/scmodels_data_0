@@ -20,6 +20,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 908,
+							"texid": 0
+						}, 
+						{
+							"polys": 931,
+							"texid": 1
+						}, 
+						{
+							"polys": 65,
+							"texid": 2
+						}
+					],
 					"name": "body",
 					"polys": 1904,
 					"verts": 1004
@@ -30,6 +44,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 428,
+							"texid": 0
+						}, 
+						{
+							"polys": 52,
+							"texid": 3
+						}, 
+						{
+							"polys": 264,
+							"texid": 1
+						}
+					],
 					"name": "head",
 					"polys": 744,
 					"verts": 422

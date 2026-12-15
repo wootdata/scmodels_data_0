@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3658,
+							"texid": 0
+						}
+					],
 					"name": "werewolf",
 					"polys": 3658,
 					"verts": 1855

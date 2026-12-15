@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 130,
+							"texid": 0
+						}, 
+						{
+							"polys": 298,
+							"texid": 1
+						}, 
+						{
+							"polys": 184,
+							"texid": 2
+						}, 
+						{
+							"polys": 1554,
+							"texid": 3
+						}, 
+						{
+							"polys": 556,
+							"texid": 4
+						}
+					],
 					"name": "cell",
 					"polys": 2722,
 					"verts": 1380

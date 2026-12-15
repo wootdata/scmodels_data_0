@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2352,
+							"texid": 0
+						}, 
+						{
+							"polys": 29,
+							"texid": 1
+						}
+					],
 					"name": "bd_cf_bsa",
 					"polys": 2381,
 					"verts": 1221
@@ -35,11 +45,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 314,
+							"texid": 2
+						}
+					],
 					"name": "bomb_f",
 					"polys": 314,
 					"verts": 195

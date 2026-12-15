@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2066,
+							"texid": 0
+						}
+					],
 					"name": "touhou_kaguya_leg",
 					"polys": 2066,
 					"verts": 1042
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2926,
+							"texid": 1
+						}
+					],
 					"name": "touhou_kaguya_body",
 					"polys": 2926,
 					"verts": 1760
@@ -45,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 908,
+							"texid": 1
+						}, 
+						{
+							"polys": 1008,
+							"texid": 0
+						}
+					],
 					"name": "touhou_kaguya_arm",
 					"polys": 1916,
 					"verts": 1058
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2524,
+							"texid": 0
+						}
+					],
 					"name": "touhou_kaguya_head",
 					"polys": 2524,
 					"verts": 1343
@@ -65,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2786,
+							"texid": 2
+						}
+					],
 					"name": "touhou_kaguya_hair",
 					"polys": 2786,
 					"verts": 1401
@@ -75,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1852,
+							"texid": 1
+						}
+					],
 					"name": "touhou_kaguya_down",
 					"polys": 1852,
 					"verts": 1060

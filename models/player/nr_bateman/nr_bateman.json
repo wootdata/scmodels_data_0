@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1014,
+							"texid": 0
+						}
+					],
 					"name": "Bateman_hands_ref",
 					"polys": 1014,
 					"verts": 518
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3008,
+							"texid": 1
+						}, 
+						{
+							"polys": 300,
+							"texid": 2
+						}
+					],
 					"name": "Bateman_head_ref",
 					"polys": 3308,
 					"verts": 1681
@@ -45,6 +61,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 336,
+							"texid": 3
+						}, 
+						{
+							"polys": 832,
+							"texid": 4
+						}, 
+						{
+							"polys": 1320,
+							"texid": 5
+						}
+					],
 					"name": "Bateman_coat_ref",
 					"polys": 2488,
 					"verts": 1322
@@ -55,6 +85,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1004,
+							"texid": 6
+						}
+					],
 					"name": "Bateman_legs_ref",
 					"polys": 1004,
 					"verts": 521

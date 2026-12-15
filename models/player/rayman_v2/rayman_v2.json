@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3472,
+							"texid": 0
+						}
+					],
 					"name": "r1",
 					"polys": 3472,
 					"verts": 1847
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2624,
+							"texid": 0
+						}
+					],
 					"name": "r2",
 					"polys": 2624,
 					"verts": 1316
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1984,
+							"texid": 0
+						}
+					],
 					"name": "r3",
 					"polys": 1984,
 					"verts": 1058
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2288,
+							"texid": 0
+						}
+					],
 					"name": "r4",
 					"polys": 2288,
 					"verts": 1288
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1932,
+							"texid": 0
+						}
+					],
 					"name": "r5",
 					"polys": 1932,
 					"verts": 1064
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1932,
+							"texid": 0
+						}
+					],
 					"name": "r6",
 					"polys": 1932,
 					"verts": 1064
@@ -85,6 +121,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2176,
+							"texid": 0
+						}
+					],
 					"name": "r7",
 					"polys": 2176,
 					"verts": 1180
@@ -95,6 +137,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3034,
+							"texid": 0
+						}
+					],
 					"name": "r8",
 					"polys": 3034,
 					"verts": 1574
@@ -105,6 +153,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1986,
+							"texid": 0
+						}
+					],
 					"name": "r9",
 					"polys": 1986,
 					"verts": 1046
@@ -115,6 +169,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1352,
+							"texid": 0
+						}
+					],
 					"name": "r10",
 					"polys": 1352,
 					"verts": 703
@@ -125,6 +185,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2796,
+							"texid": 0
+						}
+					],
 					"name": "r11",
 					"polys": 2796,
 					"verts": 1458

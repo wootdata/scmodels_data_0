@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3968,
+							"texid": 0
+						}
+					],
 					"name": "JohnMarston1",
 					"polys": 3968,
 					"verts": 2046
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3023,
+							"texid": 0
+						}
+					],
 					"name": "JohnMarston2",
 					"polys": 3023,
 					"verts": 1570
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2442,
+							"texid": 0
+						}
+					],
 					"name": "JohnMarston3",
 					"polys": 2442,
 					"verts": 1225
@@ -55,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2916,
+							"texid": 0
+						}
+					],
 					"name": "JohnMarston4",
 					"polys": 2916,
 					"verts": 1788
@@ -65,6 +89,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1068,
+							"texid": 0
+						}
+					],
 					"name": "JohnMarston5",
 					"polys": 1068,
 					"verts": 1276
@@ -75,6 +105,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1068,
+							"texid": 0
+						}
+					],
 					"name": "JohnMarston6",
 					"polys": 1068,
 					"verts": 1276

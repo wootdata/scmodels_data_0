@@ -4,6 +4,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 424,
+							"texid": 0
+						}, 
+						{
+							"polys": 176,
+							"texid": 1
+						}, 
+						{
+							"polys": 320,
+							"texid": 2
+						}, 
+						{
+							"polys": 1326,
+							"texid": 3
+						}
+					],
 					"name": "mariobody",
 					"polys": 2246,
 					"verts": 1205
@@ -14,6 +32,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 924,
+							"texid": 4
+						}, 
+						{
+							"polys": 1312,
+							"texid": 5
+						}, 
+						{
+							"polys": 84,
+							"texid": 6
+						}, 
+						{
+							"polys": 322,
+							"texid": 7
+						}, 
+						{
+							"polys": 584,
+							"texid": 2
+						}, 
+						{
+							"polys": 18,
+							"texid": 3
+						}, 
+						{
+							"polys": 30,
+							"texid": 8
+						}
+					],
 					"name": "mariohead",
 					"polys": 3274,
 					"verts": 1861
@@ -24,6 +72,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 660,
+							"texid": 0
+						}, 
+						{
+							"polys": 304,
+							"texid": 9
+						}, 
+						{
+							"polys": 256,
+							"texid": 5
+						}
+					],
 					"name": "mariolegs",
 					"polys": 1220,
 					"verts": 652

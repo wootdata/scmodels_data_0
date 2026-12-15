@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 376,
+							"texid": 0
+						}, 
+						{
+							"polys": 1210,
+							"texid": 1
+						}, 
+						{
+							"polys": 15,
+							"texid": 2
+						}, 
+						{
+							"polys": 1042,
+							"texid": 3
+						}, 
+						{
+							"polys": 203,
+							"texid": 4
+						}
+					],
 					"name": "ruby_rose_face",
 					"polys": 2846,
 					"verts": 1728
@@ -35,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2228,
+							"texid": 5
+						}
+					],
 					"name": "ruby_rose_hair1",
 					"polys": 2228,
 					"verts": 1283
@@ -45,6 +73,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1539,
+							"texid": 5
+						}
+					],
 					"name": "ruby_rose_hair2",
 					"polys": 1539,
 					"verts": 951
@@ -55,6 +89,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1246,
+							"texid": 6
+						}, 
+						{
+							"polys": 376,
+							"texid": 7
+						}
+					],
 					"name": "ruby_rose_hood",
 					"polys": 1622,
 					"verts": 845
@@ -65,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1540,
+							"texid": 2
+						}
+					],
 					"name": "ruby_rose_body1",
 					"polys": 1540,
 					"verts": 826
@@ -75,6 +125,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 58,
+							"texid": 8
+						}, 
+						{
+							"polys": 544,
+							"texid": 3
+						}, 
+						{
+							"polys": 712,
+							"texid": 6
+						}, 
+						{
+							"polys": 856,
+							"texid": 1
+						}
+					],
 					"name": "ruby_rose_body2",
 					"polys": 2170,
 					"verts": 1284
@@ -85,6 +153,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2040,
+							"texid": 8
+						}, 
+						{
+							"polys": 552,
+							"texid": 2
+						}, 
+						{
+							"polys": 72,
+							"texid": 6
+						}
+					],
 					"name": "ruby_rose_hands",
 					"polys": 2664,
 					"verts": 1374
@@ -95,6 +177,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 820,
+							"texid": 3
+						}, 
+						{
+							"polys": 56,
+							"texid": 8
+						}, 
+						{
+							"polys": 474,
+							"texid": 9
+						}, 
+						{
+							"polys": 1210,
+							"texid": 2
+						}, 
+						{
+							"polys": 188,
+							"texid": 10
+						}, 
+						{
+							"polys": 328,
+							"texid": 6
+						}
+					],
 					"name": "ruby_rose_legs",
 					"polys": 3076,
 					"verts": 1618
@@ -105,6 +213,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 836,
+							"texid": 2
+						}
+					],
 					"name": "ruby_rose_skirt1",
 					"polys": 836,
 					"verts": 517
@@ -115,6 +229,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1308,
+							"texid": 6
+						}
+					],
 					"name": "ruby_rose_skirt2",
 					"polys": 1308,
 					"verts": 948
@@ -125,6 +245,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 464,
+							"texid": 3
+						}, 
+						{
+							"polys": 3262,
+							"texid": 7
+						}, 
+						{
+							"polys": 56,
+							"texid": 2
+						}, 
+						{
+							"polys": 32,
+							"texid": 11
+						}
+					],
 					"name": "ruby_rose_belt",
 					"polys": 3814,
 					"verts": 1887
@@ -135,6 +273,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 72,
+							"texid": 12
+						}
+					],
 					"name": "ruby_rose_weapon",
 					"polys": 72,
 					"verts": 38

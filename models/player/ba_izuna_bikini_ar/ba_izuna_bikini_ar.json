@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 460,
+							"texid": 0
+						}
+					],
 					"name": "BA_Izuna_Bikini_AR_halo",
 					"polys": 460,
 					"verts": 230
@@ -35,6 +41,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1674,
+							"texid": 1
+						}, 
+						{
+							"polys": 216,
+							"texid": 2
+						}, 
+						{
+							"polys": 1458,
+							"texid": 3
+						}
+					],
 					"name": "BA_Izuna_Bikini_AR_hair",
 					"polys": 3348,
 					"verts": 1728
@@ -45,6 +65,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 290,
+							"texid": 2
+						}, 
+						{
+							"polys": 750,
+							"texid": 1
+						}, 
+						{
+							"polys": 760,
+							"texid": 4
+						}, 
+						{
+							"polys": 32,
+							"texid": 5
+						}, 
+						{
+							"polys": 92,
+							"texid": 6
+						}
+					],
 					"name": "BA_Izuna_Bikini_AR_head",
 					"polys": 1924,
 					"verts": 1143
@@ -55,6 +97,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1527,
+							"texid": 2
+						}, 
+						{
+							"polys": 1527,
+							"texid": 1
+						}
+					],
 					"name": "BA_Izuna_Bikini_AR_op",
 					"polys": 3054,
 					"verts": 1714
@@ -65,6 +117,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3146,
+							"texid": 7
+						}
+					],
 					"name": "BA_Izuna_Bikini_AR_gun",
 					"polys": 3146,
 					"verts": 1912
@@ -75,6 +133,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3146,
+							"texid": 1
+						}
+					],
 					"name": "BA_Izuna_Bikini_AR_gun_line",
 					"polys": 3146,
 					"verts": 1912
@@ -85,6 +149,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1366,
+							"texid": 2
+						}, 
+						{
+							"polys": 1366,
+							"texid": 1
+						}
+					],
 					"name": "BA_Izuna_Bikini_AR_body",
 					"polys": 2732,
 					"verts": 1402
@@ -95,6 +169,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1634,
+							"texid": 2
+						}, 
+						{
+							"polys": 1322,
+							"texid": 1
+						}
+					],
 					"name": "BA_Izuna_Bikini_AR_leg",
 					"polys": 2956,
 					"verts": 1835

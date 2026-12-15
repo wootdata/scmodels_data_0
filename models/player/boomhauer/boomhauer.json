@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 714,
+							"texid": 0
+						}, 
+						{
+							"polys": 242,
+							"texid": 1
+						}
+					],
 					"name": "JetLijapan",
 					"polys": 956,
 					"verts": 486

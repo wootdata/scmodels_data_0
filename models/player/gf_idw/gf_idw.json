@@ -20,6 +20,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 54,
+							"texid": 0
+						}, 
+						{
+							"polys": 648,
+							"texid": 1
+						}, 
+						{
+							"polys": 84,
+							"texid": 2
+						}, 
+						{
+							"polys": 178,
+							"texid": 3
+						}, 
+						{
+							"polys": 364,
+							"texid": 4
+						}
+					],
 					"name": "body",
 					"polys": 1328,
 					"verts": 722
@@ -30,6 +52,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 140,
+							"texid": 5
+						}, 
+						{
+							"polys": 386,
+							"texid": 6
+						}, 
+						{
+							"polys": 4,
+							"texid": 7
+						}
+					],
 					"name": "body2",
 					"polys": 530,
 					"verts": 293
@@ -40,6 +76,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2280,
+							"texid": 6
+						}
+					],
 					"name": "hair",
 					"polys": 2280,
 					"verts": 1156
@@ -50,6 +92,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 652,
+							"texid": 8
+						}, 
+						{
+							"polys": 45,
+							"texid": 9
+						}, 
+						{
+							"polys": 76,
+							"texid": 10
+						}, 
+						{
+							"polys": 136,
+							"texid": 2
+						}, 
+						{
+							"polys": 76,
+							"texid": 11
+						}
+					],
 					"name": "dress",
 					"polys": 985,
 					"verts": 402
@@ -60,6 +124,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 254,
+							"texid": 2
+						}, 
+						{
+							"polys": 134,
+							"texid": 5
+						}, 
+						{
+							"polys": 40,
+							"texid": 12
+						}, 
+						{
+							"polys": 74,
+							"texid": 13
+						}, 
+						{
+							"polys": 78,
+							"texid": 0
+						}, 
+						{
+							"polys": 44,
+							"texid": 14
+						}, 
+						{
+							"polys": 40,
+							"texid": 15
+						}, 
+						{
+							"polys": 196,
+							"texid": 16
+						}, 
+						{
+							"polys": 276,
+							"texid": 17
+						}, 
+						{
+							"polys": 88,
+							"texid": 18
+						}
+					],
 					"name": "op",
 					"polys": 1224,
 					"verts": 710

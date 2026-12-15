@@ -10,6 +10,100 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 33,
+							"texid": 0
+						}, 
+						{
+							"polys": 4,
+							"texid": 1
+						}, 
+						{
+							"polys": 52,
+							"texid": 2
+						}, 
+						{
+							"polys": 24,
+							"texid": 3
+						}, 
+						{
+							"polys": 20,
+							"texid": 4
+						}, 
+						{
+							"polys": 30,
+							"texid": 5
+						}, 
+						{
+							"polys": 30,
+							"texid": 6
+						}, 
+						{
+							"polys": 8,
+							"texid": 7
+						}, 
+						{
+							"polys": 28,
+							"texid": 8
+						}, 
+						{
+							"polys": 4,
+							"texid": 9
+						}, 
+						{
+							"polys": 52,
+							"texid": 10
+						}, 
+						{
+							"polys": 8,
+							"texid": 11
+						}, 
+						{
+							"polys": 24,
+							"texid": 12
+						}, 
+						{
+							"polys": 2,
+							"texid": 13
+						}, 
+						{
+							"polys": 8,
+							"texid": 14
+						}, 
+						{
+							"polys": 66,
+							"texid": 15
+						}, 
+						{
+							"polys": 42,
+							"texid": 16
+						}, 
+						{
+							"polys": 49,
+							"texid": 17
+						}, 
+						{
+							"polys": 41,
+							"texid": 18
+						}, 
+						{
+							"polys": 25,
+							"texid": 19
+						}, 
+						{
+							"polys": 2,
+							"texid": 20
+						}, 
+						{
+							"polys": 68,
+							"texid": 21
+						}, 
+						{
+							"polys": 12,
+							"texid": 22
+						}
+					],
 					"name": "barn_reference",
 					"polys": 632,
 					"verts": 329
@@ -20,16 +114,53 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 35,
+							"texid": 23
+						}, 
+						{
+							"polys": 8,
+							"texid": 24
+						}, 
+						{
+							"polys": 30,
+							"texid": 25
+						}, 
+						{
+							"polys": 15,
+							"texid": 26
+						}
+					],
 					"name": "barn_holster_reference",
 					"polys": 88,
 					"verts": 44
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 35,
+							"texid": 23
+						}, 
+						{
+							"polys": 8,
+							"texid": 24
+						}, 
+						{
+							"polys": 30,
+							"texid": 25
+						}, 
+						{
+							"polys": 15,
+							"texid": 26
+						}
+					],
 					"name": "barn_glock_reference",
 					"polys": 88,
 					"verts": 44
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0

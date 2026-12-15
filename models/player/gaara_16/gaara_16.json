@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 488,
+							"texid": 0
+						}, 
+						{
+							"polys": 1904,
+							"texid": 1
+						}, 
+						{
+							"polys": 204,
+							"texid": 2
+						}
+					],
 					"name": "Gaara_Body",
 					"polys": 2596,
 					"verts": 1343
@@ -35,6 +49,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 956,
+							"texid": 0
+						}
+					],
 					"name": "Gaara_Hair",
 					"polys": 956,
 					"verts": 1066
@@ -45,6 +65,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 512,
+							"texid": 2
+						}
+					],
 					"name": "Gaara_Gourd",
 					"polys": 512,
 					"verts": 274

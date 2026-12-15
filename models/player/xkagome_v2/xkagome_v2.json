@@ -20,6 +20,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 438,
+							"texid": 0
+						}, 
+						{
+							"polys": 396,
+							"texid": 1
+						}
+					],
 					"name": "XKagome_xdm_kagome_reference_sms_body",
 					"polys": 834,
 					"verts": 440
@@ -30,6 +40,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 642,
+							"texid": 2
+						}, 
+						{
+							"polys": 688,
+							"texid": 3
+						}
+					],
 					"name": "XKagome_xdm_kagome_reference_sms_fuku",
 					"polys": 1330,
 					"verts": 694
@@ -40,11 +60,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 86,
+							"texid": 3
+						}
+					],
 					"name": "XKagome_xdm_kagome_reference_sms_fuku_detail0",
 					"polys": 86,
 					"verts": 55
@@ -55,6 +82,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 711,
+							"texid": 2
+						}, 
+						{
+							"polys": 332,
+							"texid": 4
+						}, 
+						{
+							"polys": 48,
+							"texid": 1
+						}
+					],
 					"name": "XKagome_xdm_kagome_reference_sms_head",
 					"polys": 1091,
 					"verts": 580
@@ -65,11 +106,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 176,
+							"texid": 2
+						}
+					],
 					"name": "XKagome_xdm_kagome_reference_sms_head_detail0",
 					"polys": 176,
 					"verts": 112

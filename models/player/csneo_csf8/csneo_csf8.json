@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2146,
+							"texid": 0
+						}, 
+						{
+							"polys": 129,
+							"texid": 1
+						}
+					],
 					"name": "cm_c1_r07_Body",
 					"polys": 2275,
 					"verts": 1163
@@ -35,11 +45,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 314,
+							"texid": 2
+						}
+					],
 					"name": "bomb_m",
 					"polys": 314,
 					"verts": 195

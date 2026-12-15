@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1479,
+							"texid": 0
+						}
+					],
 					"name": "4",
 					"polys": 1479,
 					"verts": 791
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1093,
+							"texid": 0
+						}
+					],
 					"name": "3",
 					"polys": 1093,
 					"verts": 675
@@ -45,6 +57,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1054,
+							"texid": 1
+						}, 
+						{
+							"polys": 178,
+							"texid": 2
+						}, 
+						{
+							"polys": 1028,
+							"texid": 0
+						}
+					],
 					"name": "2",
 					"polys": 2260,
 					"verts": 1203
@@ -55,6 +81,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 376,
+							"texid": 1
+						}, 
+						{
+							"polys": 70,
+							"texid": 3
+						}, 
+						{
+							"polys": 70,
+							"texid": 4
+						}, 
+						{
+							"polys": 1114,
+							"texid": 2
+						}, 
+						{
+							"polys": 18,
+							"texid": 0
+						}
+					],
 					"name": "1",
 					"polys": 1648,
 					"verts": 904

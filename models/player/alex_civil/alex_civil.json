@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2257,
+							"texid": 0
+						}, 
+						{
+							"polys": 339,
+							"texid": 1
+						}, 
+						{
+							"polys": 276,
+							"texid": 2
+						}
+					],
 					"name": "alexp",
 					"polys": 2872,
 					"verts": 1504

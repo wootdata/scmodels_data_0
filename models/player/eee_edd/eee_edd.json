@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1787,
+							"texid": 0
+						}
+					],
 					"name": "EDD_AGGHHH",
 					"polys": 1787,
 					"verts": 972

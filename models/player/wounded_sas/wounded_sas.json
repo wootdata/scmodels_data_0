@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 24,
+							"texid": 0
+						}, 
+						{
+							"polys": 412,
+							"texid": 1
+						}, 
+						{
+							"polys": 1125,
+							"texid": 2
+						}, 
+						{
+							"polys": 613,
+							"texid": 3
+						}, 
+						{
+							"polys": 92,
+							"texid": 4
+						}, 
+						{
+							"polys": 40,
+							"texid": 5
+						}, 
+						{
+							"polys": 16,
+							"texid": 6
+						}, 
+						{
+							"polys": 488,
+							"texid": 7
+						}, 
+						{
+							"polys": 616,
+							"texid": 8
+						}
+					],
 					"name": "sas-nohood",
 					"polys": 3426,
 					"verts": 1755
@@ -35,6 +73,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 42,
+							"texid": 3
+						}, 
+						{
+							"polys": 316,
+							"texid": 9
+						}
+					],
 					"name": "a",
 					"polys": 358,
 					"verts": 191

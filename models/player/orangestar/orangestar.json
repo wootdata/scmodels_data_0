@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 413,
+							"texid": 0
+						}, 
+						{
+							"polys": 196,
+							"texid": 1
+						}, 
+						{
+							"polys": 112,
+							"texid": 2
+						}, 
+						{
+							"polys": 234,
+							"texid": 3
+						}
+					],
 					"name": "body",
 					"polys": 955,
 					"verts": 539
@@ -35,6 +53,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 902,
+							"texid": 4
+						}, 
+						{
+							"polys": 88,
+							"texid": 5
+						}, 
+						{
+							"polys": 506,
+							"texid": 6
+						}
+					],
 					"name": "nig",
 					"polys": 1496,
 					"verts": 838
@@ -45,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 168,
+							"texid": 7
+						}
+					],
 					"name": "cmrd",
 					"polys": 168,
 					"verts": 94

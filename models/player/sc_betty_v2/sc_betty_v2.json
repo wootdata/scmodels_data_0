@@ -25,6 +25,44 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 380,
+							"texid": 0
+						}, 
+						{
+							"polys": 731,
+							"texid": 1
+						}, 
+						{
+							"polys": 80,
+							"texid": 2
+						}, 
+						{
+							"polys": 582,
+							"texid": 3
+						}, 
+						{
+							"polys": 370,
+							"texid": 4
+						}, 
+						{
+							"polys": 144,
+							"texid": 5
+						}, 
+						{
+							"polys": 180,
+							"texid": 6
+						}, 
+						{
+							"polys": 2,
+							"texid": 7
+						}, 
+						{
+							"polys": 157,
+							"texid": 8
+						}
+					],
 					"name": "SC_female_torso_ref",
 					"polys": 2626,
 					"verts": 1186
@@ -35,6 +73,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 332,
+							"texid": 9
+						}, 
+						{
+							"polys": 440,
+							"texid": 10
+						}
+					],
 					"name": "SC_betty_head_ref",
 					"polys": 772,
 					"verts": 421
@@ -45,6 +93,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 22,
+							"texid": 8
+						}, 
+						{
+							"polys": 600,
+							"texid": 0
+						}, 
+						{
+							"polys": 210,
+							"texid": 3
+						}, 
+						{
+							"polys": 84,
+							"texid": 11
+						}
+					],
 					"name": "SC_female_legs_ref",
 					"polys": 916,
 					"verts": 509
@@ -55,6 +121,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 220,
+							"texid": 12
+						}, 
+						{
+							"polys": 84,
+							"texid": 13
+						}, 
+						{
+							"polys": 84,
+							"texid": 14
+						}, 
+						{
+							"polys": 84,
+							"texid": 15
+						}, 
+						{
+							"polys": 84,
+							"texid": 16
+						}, 
+						{
+							"polys": 84,
+							"texid": 17
+						}
+					],
 					"name": "SC_betty_lights_ref",
 					"polys": 640,
 					"verts": 365

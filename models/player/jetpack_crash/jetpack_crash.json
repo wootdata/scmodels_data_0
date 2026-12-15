@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 871,
+							"texid": 0
+						}
+					],
 					"name": "Jetpack_Crash",
 					"polys": 871,
 					"verts": 444

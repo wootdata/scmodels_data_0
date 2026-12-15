@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 662,
+							"texid": 0
+						}, 
+						{
+							"polys": 835,
+							"texid": 1
+						}, 
+						{
+							"polys": 34,
+							"texid": 2
+						}, 
+						{
+							"polys": 34,
+							"texid": 3
+						}
+					],
 					"name": "Okuu_Head",
 					"polys": 1565,
 					"verts": 925
@@ -35,6 +53,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2392,
+							"texid": 4
+						}
+					],
 					"name": "Okuu_Arms",
 					"polys": 2392,
 					"verts": 1228
@@ -45,6 +69,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1775,
+							"texid": 5
+						}, 
+						{
+							"polys": 67,
+							"texid": 6
+						}
+					],
 					"name": "Okuu_Body_Top",
 					"polys": 1842,
 					"verts": 972
@@ -55,6 +89,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 356,
+							"texid": 7
+						}, 
+						{
+							"polys": 682,
+							"texid": 0
+						}, 
+						{
+							"polys": 960,
+							"texid": 8
+						}, 
+						{
+							"polys": 509,
+							"texid": 4
+						}
+					],
 					"name": "Okuu_Body2_Bottom",
 					"polys": 2507,
 					"verts": 1167
@@ -65,6 +117,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3095,
+							"texid": 9
+						}
+					],
 					"name": "Okuu_Hair2",
 					"polys": 3095,
 					"verts": 1989
@@ -75,6 +133,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 660,
+							"texid": 10
+						}, 
+						{
+							"polys": 732,
+							"texid": 11
+						}
+					],
 					"name": "Okuu_Elephant_Foot",
 					"polys": 1392,
 					"verts": 728
@@ -85,6 +153,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2065,
+							"texid": 13
+						}, 
+						{
+							"polys": 140,
+							"texid": 14
+						}, 
+						{
+							"polys": 420,
+							"texid": 12
+						}
+					],
 					"name": "Okuu_Cloak",
 					"polys": 2625,
 					"verts": 1515
@@ -95,6 +177,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 67,
+							"texid": 15
+						}
+					],
 					"name": "Okuu_Eye",
 					"polys": 67,
 					"verts": 43

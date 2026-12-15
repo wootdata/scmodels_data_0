@@ -20,6 +20,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3449,
+							"texid": 0
+						}
+					],
 					"name": "rb_ref",
 					"polys": 3449,
 					"verts": 1826

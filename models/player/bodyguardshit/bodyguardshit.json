@@ -25,6 +25,92 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 35,
+							"texid": 0
+						}, 
+						{
+							"polys": 54,
+							"texid": 1
+						}, 
+						{
+							"polys": 41,
+							"texid": 2
+						}, 
+						{
+							"polys": 22,
+							"texid": 3
+						}, 
+						{
+							"polys": 38,
+							"texid": 4
+						}, 
+						{
+							"polys": 22,
+							"texid": 5
+						}, 
+						{
+							"polys": 46,
+							"texid": 6
+						}, 
+						{
+							"polys": 73,
+							"texid": 7
+						}, 
+						{
+							"polys": 26,
+							"texid": 8
+						}, 
+						{
+							"polys": 13,
+							"texid": 9
+						}, 
+						{
+							"polys": 13,
+							"texid": 10
+						}, 
+						{
+							"polys": 16,
+							"texid": 11
+						}, 
+						{
+							"polys": 13,
+							"texid": 12
+						}, 
+						{
+							"polys": 12,
+							"texid": 13
+						}, 
+						{
+							"polys": 6,
+							"texid": 14
+						}, 
+						{
+							"polys": 68,
+							"texid": 15
+						}, 
+						{
+							"polys": 16,
+							"texid": 16
+						}, 
+						{
+							"polys": 6,
+							"texid": 17
+						}, 
+						{
+							"polys": 6,
+							"texid": 18
+						}, 
+						{
+							"polys": 8,
+							"texid": 19
+						}, 
+						{
+							"polys": 24,
+							"texid": 20
+						}
+					],
 					"name": "gman_reference",
 					"polys": 558,
 					"verts": 310
@@ -35,11 +121,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 22,
+							"texid": 21
+						}
+					],
 					"name": "gman_cell",
 					"polys": 22,
 					"verts": 16
@@ -50,41 +143,100 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 12,
+							"texid": 22
+						}, 
+						{
+							"polys": 2,
+							"texid": 23
+						}, 
+						{
+							"polys": 10,
+							"texid": 24
+						}
+					],
 					"name": "weapon_pistol_ref",
 					"polys": 24,
 					"verts": 14
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 86,
+							"texid": 25
+						}
+					],
 					"name": "weapon_deagle_ref",
 					"polys": 86,
 					"verts": 51
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 136,
+							"texid": 26
+						}
+					],
 					"name": "weapon_shotgun_ref",
 					"polys": 136,
 					"verts": 82
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 240,
+							"texid": 27
+						}
+					],
 					"name": "weapon_uzis_ref",
 					"polys": 240,
 					"verts": 168
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 138,
+							"texid": 28
+						}
+					],
 					"name": "weapon_mp5_ref",
 					"polys": 138,
 					"verts": 86
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 166,
+							"texid": 29
+						}, 
+						{
+							"polys": 8,
+							"texid": 30
+						}, 
+						{
+							"polys": 12,
+							"texid": 31
+						}
+					],
 					"name": "weapon_sniper_ref",
 					"polys": 186,
 					"verts": 132
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 478,
+							"texid": 32
+						}
+					],
 					"name": "weapon_minigun_ref",
 					"polys": 478,
 					"verts": 294

@@ -20,6 +20,100 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 82,
+							"texid": 0
+						}, 
+						{
+							"polys": 124,
+							"texid": 1
+						}, 
+						{
+							"polys": 22,
+							"texid": 2
+						}, 
+						{
+							"polys": 190,
+							"texid": 3
+						}, 
+						{
+							"polys": 64,
+							"texid": 4
+						}, 
+						{
+							"polys": 194,
+							"texid": 5
+						}, 
+						{
+							"polys": 120,
+							"texid": 6
+						}, 
+						{
+							"polys": 166,
+							"texid": 7
+						}, 
+						{
+							"polys": 14,
+							"texid": 8
+						}, 
+						{
+							"polys": 80,
+							"texid": 9
+						}, 
+						{
+							"polys": 24,
+							"texid": 10
+						}, 
+						{
+							"polys": 98,
+							"texid": 11
+						}, 
+						{
+							"polys": 102,
+							"texid": 12
+						}, 
+						{
+							"polys": 34,
+							"texid": 13
+						}, 
+						{
+							"polys": 76,
+							"texid": 14
+						}, 
+						{
+							"polys": 40,
+							"texid": 15
+						}, 
+						{
+							"polys": 104,
+							"texid": 16
+						}, 
+						{
+							"polys": 12,
+							"texid": 17
+						}, 
+						{
+							"polys": 16,
+							"texid": 18
+						}, 
+						{
+							"polys": 44,
+							"texid": 19
+						}, 
+						{
+							"polys": 38,
+							"texid": 20
+						}, 
+						{
+							"polys": 203,
+							"texid": 21
+						}, 
+						{
+							"polys": 64,
+							"texid": 22
+						}
+					],
 					"name": "BARNEY_BODY",
 					"polys": 1911,
 					"verts": 951

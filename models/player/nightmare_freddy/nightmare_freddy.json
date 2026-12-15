@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 118,
+							"texid": 0
+						}, 
+						{
+							"polys": 2622,
+							"texid": 1
+						}
+					],
 					"name": "nm_body",
 					"polys": 2740,
 					"verts": 1435
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 960,
+							"texid": 2
+						}
+					],
 					"name": "nm_body2",
 					"polys": 960,
 					"verts": 659
@@ -45,6 +61,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 178,
+							"texid": 0
+						}, 
+						{
+							"polys": 1342,
+							"texid": 1
+						}
+					],
 					"name": "nm_head",
 					"polys": 1520,
 					"verts": 803
@@ -55,6 +81,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1648,
+							"texid": 2
+						}
+					],
 					"name": "nm_head2",
 					"polys": 1648,
 					"verts": 1224

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1455,
+							"texid": 0
+						}
+					],
 					"name": "1",
 					"polys": 1455,
 					"verts": 745
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2405,
+							"texid": 0
+						}
+					],
 					"name": "2",
 					"polys": 2405,
 					"verts": 926
@@ -45,6 +57,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2270,
+							"texid": 1
+						}, 
+						{
+							"polys": 90,
+							"texid": 2
+						}, 
+						{
+							"polys": 507,
+							"texid": 0
+						}
+					],
 					"name": "Head",
 					"polys": 2867,
 					"verts": 1653

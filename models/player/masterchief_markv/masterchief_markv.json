@@ -15,6 +15,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1910,
+							"texid": 0
+						}, 
+						{
+							"polys": 104,
+							"texid": 1
+						}
+					],
 					"name": "masterchiefbybadboyzay",
 					"polys": 2014,
 					"verts": 1071

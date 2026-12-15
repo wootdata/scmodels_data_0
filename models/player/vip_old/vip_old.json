@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 94,
+							"texid": 0
+						}, 
+						{
+							"polys": 452,
+							"texid": 1
+						}, 
+						{
+							"polys": 132,
+							"texid": 2
+						}
+					],
 					"name": "template_vip",
 					"polys": 678,
 					"verts": 350

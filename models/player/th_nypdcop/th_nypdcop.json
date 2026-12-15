@@ -25,6 +25,64 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 98,
+							"texid": 0
+						}, 
+						{
+							"polys": 136,
+							"texid": 1
+						}, 
+						{
+							"polys": 80,
+							"texid": 2
+						}, 
+						{
+							"polys": 82,
+							"texid": 3
+						}, 
+						{
+							"polys": 54,
+							"texid": 4
+						}, 
+						{
+							"polys": 6,
+							"texid": 5
+						}, 
+						{
+							"polys": 12,
+							"texid": 6
+						}, 
+						{
+							"polys": 8,
+							"texid": 7
+						}, 
+						{
+							"polys": 6,
+							"texid": 8
+						}, 
+						{
+							"polys": 41,
+							"texid": 9
+						}, 
+						{
+							"polys": 78,
+							"texid": 10
+						}, 
+						{
+							"polys": 58,
+							"texid": 11
+						}, 
+						{
+							"polys": 44,
+							"texid": 12
+						}, 
+						{
+							"polys": 16,
+							"texid": 13
+						}
+					],
 					"name": "nypdcop",
 					"polys": 719,
 					"verts": 385

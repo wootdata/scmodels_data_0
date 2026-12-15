@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1175,
+							"texid": 0
+						}, 
+						{
+							"polys": 261,
+							"texid": 1
+						}
+					],
 					"name": "head_krauser",
 					"polys": 1436,
 					"verts": 778
@@ -35,6 +45,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1045,
+							"texid": 2
+						}, 
+						{
+							"polys": 784,
+							"texid": 3
+						}, 
+						{
+							"polys": 640,
+							"texid": 4
+						}
+					],
 					"name": "torso_krauser",
 					"polys": 2469,
 					"verts": 1484
@@ -45,6 +69,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1022,
+							"texid": 5
+						}, 
+						{
+							"polys": 516,
+							"texid": 6
+						}, 
+						{
+							"polys": 78,
+							"texid": 7
+						}, 
+						{
+							"polys": 172,
+							"texid": 8
+						}
+					],
 					"name": "legs_krauser",
 					"polys": 1788,
 					"verts": 1067

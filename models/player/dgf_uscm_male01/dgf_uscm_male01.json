@@ -25,6 +25,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 541,
+							"texid": 0
+						}, 
+						{
+							"polys": 440,
+							"texid": 1
+						}, 
+						{
+							"polys": 266,
+							"texid": 2
+						}, 
+						{
+							"polys": 272,
+							"texid": 3
+						}, 
+						{
+							"polys": 164,
+							"texid": 4
+						}, 
+						{
+							"polys": 48,
+							"texid": 5
+						}
+					],
 					"name": "USCM_MALE01_ref",
 					"polys": 1731,
 					"verts": 937

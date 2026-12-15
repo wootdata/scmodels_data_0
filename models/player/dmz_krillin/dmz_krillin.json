@@ -25,11 +25,31 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 776,
+							"texid": 0
+						}, 
+						{
+							"polys": 320,
+							"texid": 1
+						}
+					],
 					"name": "krillin",
 					"polys": 1096,
 					"verts": 567
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 1860,
+							"texid": 0
+						}, 
+						{
+							"polys": 320,
+							"texid": 1
+						}
+					],
 					"name": "krillinhigh",
 					"polys": 2180,
 					"verts": 1127

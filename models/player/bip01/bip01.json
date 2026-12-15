@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1600,
+							"texid": 0
+						}, 
+						{
+							"polys": 456,
+							"texid": 1
+						}
+					],
 					"name": "Bip01",
 					"polys": 2056,
 					"verts": 1105

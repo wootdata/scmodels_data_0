@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1384,
+							"texid": 0
+						}, 
+						{
+							"polys": 868,
+							"texid": 1
+						}
+					],
 					"name": "cheburator",
 					"polys": 2252,
 					"verts": 1198

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 116,
+							"texid": 0
+						}
+					],
 					"name": "Halo",
 					"polys": 116,
 					"verts": 58
@@ -35,6 +41,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1752,
+							"texid": 1
+						}, 
+						{
+							"polys": 296,
+							"texid": 2
+						}
+					],
 					"name": "Hair",
 					"polys": 2048,
 					"verts": 1089
@@ -45,6 +61,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 134,
+							"texid": 3
+						}, 
+						{
+							"polys": 684,
+							"texid": 4
+						}, 
+						{
+							"polys": 32,
+							"texid": 5
+						}
+					],
 					"name": "Head",
 					"polys": 850,
 					"verts": 481
@@ -55,6 +85,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1532,
+							"texid": 2
+						}
+					],
 					"name": "Top",
 					"polys": 1532,
 					"verts": 828
@@ -65,6 +101,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 228,
+							"texid": 2
+						}
+					],
 					"name": "Hood",
 					"polys": 228,
 					"verts": 153
@@ -75,6 +117,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1101,
+							"texid": 2
+						}
+					],
 					"name": "Bag",
 					"polys": 1101,
 					"verts": 636
@@ -85,6 +133,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1114,
+							"texid": 2
+						}
+					],
 					"name": "Leg",
 					"polys": 1114,
 					"verts": 631
@@ -95,6 +149,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 157,
+							"texid": 2
+						}
+					],
 					"name": "Skirt",
 					"polys": 157,
 					"verts": 117

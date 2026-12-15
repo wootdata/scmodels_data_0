@@ -20,6 +20,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 766,
+							"texid": 0
+						}, 
+						{
+							"polys": 736,
+							"texid": 1
+						}, 
+						{
+							"polys": 782,
+							"texid": 2
+						}, 
+						{
+							"polys": 9,
+							"texid": 3
+						}
+					],
 					"name": "NPCSEAGLE",
 					"polys": 2293,
 					"verts": 1196

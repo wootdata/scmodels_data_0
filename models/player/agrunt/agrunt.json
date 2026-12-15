@@ -25,6 +25,36 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 196,
+							"texid": 0
+						}, 
+						{
+							"polys": 733,
+							"texid": 1
+						}, 
+						{
+							"polys": 170,
+							"texid": 2
+						}, 
+						{
+							"polys": 224,
+							"texid": 3
+						}, 
+						{
+							"polys": 206,
+							"texid": 4
+						}, 
+						{
+							"polys": 118,
+							"texid": 5
+						}, 
+						{
+							"polys": 51,
+							"texid": 6
+						}
+					],
 					"name": "agrunt(ref)ps2",
 					"polys": 1698,
 					"verts": 927

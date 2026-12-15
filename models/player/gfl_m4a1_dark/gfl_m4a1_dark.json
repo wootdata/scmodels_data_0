@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 3416,
+							"texid": 0
+						}
+					],
 					"name": "head",
 					"polys": 3416,
 					"verts": 1812
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1086,
+							"texid": 0
+						}
+					],
 					"name": "head2",
 					"polys": 1086,
 					"verts": 646
@@ -45,6 +57,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 644,
+							"texid": 1
+						}, 
+						{
+							"polys": 28,
+							"texid": 2
+						}
+					],
 					"name": "hitomi",
 					"polys": 672,
 					"verts": 394
@@ -55,6 +77,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 356,
+							"texid": 2
+						}
+					],
 					"name": "face",
 					"polys": 356,
 					"verts": 214
@@ -65,6 +93,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1780,
+							"texid": 3
+						}
+					],
 					"name": "face_details",
 					"polys": 1780,
 					"verts": 1076
@@ -75,6 +109,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2926,
+							"texid": 4
+						}
+					],
 					"name": "body",
 					"polys": 2926,
 					"verts": 1562
@@ -85,6 +125,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 530,
+							"texid": 5
+						}, 
+						{
+							"polys": 288,
+							"texid": 6
+						}, 
+						{
+							"polys": 1262,
+							"texid": 7
+						}
+					],
 					"name": "body1",
 					"polys": 2080,
 					"verts": 1195
@@ -95,6 +149,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 80,
+							"texid": 8
+						}, 
+						{
+							"polys": 6,
+							"texid": 7
+						}, 
+						{
+							"polys": 474,
+							"texid": 9
+						}
+					],
 					"name": "body2",
 					"polys": 560,
 					"verts": 285
@@ -105,6 +173,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 138,
+							"texid": 10
+						}, 
+						{
+							"polys": 2969,
+							"texid": 11
+						}
+					],
 					"name": "hair",
 					"polys": 3107,
 					"verts": 1844
@@ -115,6 +193,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2412,
+							"texid": 11
+						}
+					],
 					"name": "hair1",
 					"polys": 2412,
 					"verts": 1217
@@ -125,6 +209,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1278,
+							"texid": 12
+						}
+					],
 					"name": "jacket",
 					"polys": 1278,
 					"verts": 447
@@ -135,6 +225,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1560,
+							"texid": 13
+						}
+					],
 					"name": "boots",
 					"polys": 1560,
 					"verts": 787

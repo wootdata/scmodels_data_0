@@ -20,6 +20,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 47,
+							"texid": 0
+						}, 
+						{
+							"polys": 306,
+							"texid": 1
+						}, 
+						{
+							"polys": 186,
+							"texid": 2
+						}, 
+						{
+							"polys": 68,
+							"texid": 3
+						}, 
+						{
+							"polys": 138,
+							"texid": 4
+						}, 
+						{
+							"polys": 16,
+							"texid": 5
+						}, 
+						{
+							"polys": 68,
+							"texid": 6
+						}, 
+						{
+							"polys": 630,
+							"texid": 7
+						}, 
+						{
+							"polys": 948,
+							"texid": 8
+						}, 
+						{
+							"polys": 542,
+							"texid": 9
+						}
+					],
 					"name": "arab_hamas",
 					"polys": 2949,
 					"verts": 1618

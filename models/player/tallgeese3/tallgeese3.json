@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 652,
+							"texid": 0
+						}, 
+						{
+							"polys": 680,
+							"texid": 1
+						}, 
+						{
+							"polys": 240,
+							"texid": 2
+						}, 
+						{
+							"polys": 196,
+							"texid": 3
+						}, 
+						{
+							"polys": 208,
+							"texid": 4
+						}
+					],
 					"name": "tall",
 					"polys": 1976,
 					"verts": 1167

@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1196,
+							"texid": 0
+						}
+					],
 					"name": "leg",
 					"polys": 1196,
 					"verts": 625
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2786,
+							"texid": 0
+						}
+					],
 					"name": "other",
 					"polys": 2786,
 					"verts": 1460
@@ -45,6 +57,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1268,
+							"texid": 0
+						}, 
+						{
+							"polys": 40,
+							"texid": 1
+						}, 
+						{
+							"polys": 80,
+							"texid": 2
+						}
+					],
 					"name": "head",
 					"polys": 1388,
 					"verts": 846

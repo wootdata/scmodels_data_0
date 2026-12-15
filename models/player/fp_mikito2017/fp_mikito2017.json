@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 982,
+							"texid": 0
+						}, 
+						{
+							"polys": 422,
+							"texid": 1
+						}, 
+						{
+							"polys": 462,
+							"texid": 2
+						}, 
+						{
+							"polys": 24,
+							"texid": 3
+						}
+					],
 					"name": "Terrant_ref",
 					"polys": 1890,
 					"verts": 989
@@ -35,6 +53,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 332,
+							"texid": 4
+						}, 
+						{
+							"polys": 80,
+							"texid": 5
+						}, 
+						{
+							"polys": 96,
+							"texid": 6
+						}, 
+						{
+							"polys": 1586,
+							"texid": 7
+						}
+					],
 					"name": "complementos",
 					"polys": 2094,
 					"verts": 1071
@@ -45,6 +81,32 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 860,
+							"texid": 8
+						}, 
+						{
+							"polys": 72,
+							"texid": 9
+						}, 
+						{
+							"polys": 126,
+							"texid": 10
+						}, 
+						{
+							"polys": 2045,
+							"texid": 11
+						}, 
+						{
+							"polys": 423,
+							"texid": 12
+						}, 
+						{
+							"polys": 166,
+							"texid": 13
+						}
+					],
 					"name": "cabeza",
 					"polys": 3692,
 					"verts": 1921
@@ -55,6 +117,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1052,
+							"texid": 14
+						}
+					],
 					"name": "casco",
 					"polys": 1052,
 					"verts": 652

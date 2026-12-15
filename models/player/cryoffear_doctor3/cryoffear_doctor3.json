@@ -25,6 +25,48 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 228,
+							"texid": 0
+						}, 
+						{
+							"polys": 422,
+							"texid": 1
+						}, 
+						{
+							"polys": 504,
+							"texid": 2
+						}, 
+						{
+							"polys": 226,
+							"texid": 3
+						}, 
+						{
+							"polys": 70,
+							"texid": 4
+						}, 
+						{
+							"polys": 70,
+							"texid": 5
+						}, 
+						{
+							"polys": 1436,
+							"texid": 6
+						}, 
+						{
+							"polys": 20,
+							"texid": 7
+						}, 
+						{
+							"polys": 20,
+							"texid": 8
+						}, 
+						{
+							"polys": 66,
+							"texid": 9
+						}
+					],
 					"name": "doctor3",
 					"polys": 3062,
 					"verts": 1649

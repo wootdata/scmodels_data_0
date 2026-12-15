@@ -25,6 +25,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2592,
+							"texid": 0
+						}
+					],
 					"name": "SC2_Allalak_body2",
 					"polys": 2592,
 					"verts": 1423
@@ -35,6 +41,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1648,
+							"texid": 0
+						}
+					],
 					"name": "SC2_Allalak_body",
 					"polys": 1648,
 					"verts": 931
@@ -45,6 +57,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 112,
+							"texid": 1
+						}
+					],
 					"name": "SC2_Allalak_Light",
 					"polys": 112,
 					"verts": 136

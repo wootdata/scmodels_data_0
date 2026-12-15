@@ -20,11 +20,47 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 168,
+							"texid": 0
+						}, 
+						{
+							"polys": 368,
+							"texid": 1
+						}, 
+						{
+							"polys": 60,
+							"texid": 2
+						}, 
+						{
+							"polys": 52,
+							"texid": 3
+						}
+					],
 					"name": "marco",
 					"polys": 648,
 					"verts": 334
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 168,
+							"texid": 0
+						}, 
+						{
+							"polys": 368,
+							"texid": 1
+						}, 
+						{
+							"polys": 60,
+							"texid": 2
+						}, 
+						{
+							"polys": 52,
+							"texid": 3
+						}
+					],
 					"name": "marco",
 					"polys": 648,
 					"verts": 334

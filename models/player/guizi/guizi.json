@@ -25,6 +25,24 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2084,
+							"texid": 0
+						}, 
+						{
+							"polys": 500,
+							"texid": 1
+						}, 
+						{
+							"polys": 998,
+							"texid": 2
+						}, 
+						{
+							"polys": 228,
+							"texid": 3
+						}
+					],
 					"name": "modchina_FK_XIAORIBEN",
 					"polys": 3810,
 					"verts": 2013
@@ -35,16 +53,24 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 44,
+							"texid": 4
+						}
+					],
 					"name": "bomb",
 					"polys": 44,
 					"verts": 24

@@ -25,6 +25,28 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 213,
+							"texid": 0
+						}, 
+						{
+							"polys": 600,
+							"texid": 1
+						}, 
+						{
+							"polys": 117,
+							"texid": 2
+						}, 
+						{
+							"polys": 99,
+							"texid": 3
+						}, 
+						{
+							"polys": 220,
+							"texid": 4
+						}
+					],
 					"name": "oddjob",
 					"polys": 1249,
 					"verts": 387
@@ -35,11 +57,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 22,
+							"texid": 5
+						}
+					],
 					"name": "gman_cell",
 					"polys": 22,
 					"verts": 16

@@ -4,6 +4,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 1132,
+							"texid": 0
+						}, 
+						{
+							"polys": 2,
+							"texid": 1
+						}
+					],
 					"name": "biofermin",
 					"polys": 1134,
 					"verts": 612

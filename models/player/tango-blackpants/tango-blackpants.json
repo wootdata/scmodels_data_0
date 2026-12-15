@@ -25,6 +25,20 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 116,
+							"texid": 0
+						}, 
+						{
+							"polys": 190,
+							"texid": 1
+						}, 
+						{
+							"polys": 371,
+							"texid": 2
+						}
+					],
 					"name": "blackpants",
 					"polys": 677,
 					"verts": 363
@@ -35,11 +49,18 @@
 		{
 			"models": [
 				{
+					"meshes": [],
 					"name": "blank",
 					"polys": 0,
 					"verts": 0
 				}, 
 				{
+					"meshes": [
+						{
+							"polys": 160,
+							"texid": 3
+						}
+					],
 					"name": "nvg",
 					"polys": 160,
 					"verts": 110

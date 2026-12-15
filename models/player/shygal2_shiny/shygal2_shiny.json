@@ -25,6 +25,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 167,
+							"texid": 0
+						}, 
+						{
+							"polys": 965,
+							"texid": 1
+						}
+					],
 					"name": "leg_fixed",
 					"polys": 1132,
 					"verts": 624
@@ -35,6 +45,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 719,
+							"texid": 2
+						}
+					],
 					"name": "leg_fixed_shiny",
 					"polys": 719,
 					"verts": 426
@@ -45,6 +61,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 252,
+							"texid": 2
+						}
+					],
 					"name": "leg_shiny_test",
 					"polys": 252,
 					"verts": 144
@@ -55,6 +77,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 280,
+							"texid": 1
+						}, 
+						{
+							"polys": 1923,
+							"texid": 0
+						}
+					],
 					"name": "head_fixed",
 					"polys": 2203,
 					"verts": 1120
@@ -65,6 +97,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 2203,
+							"texid": 2
+						}
+					],
 					"name": "head_fixed_shiny",
 					"polys": 2203,
 					"verts": 1120
@@ -75,6 +113,16 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 742,
+							"texid": 0
+						}, 
+						{
+							"polys": 808,
+							"texid": 1
+						}
+					],
 					"name": "body_fixed",
 					"polys": 1550,
 					"verts": 891
@@ -85,6 +133,12 @@
 		{
 			"models": [
 				{
+					"meshes": [
+						{
+							"polys": 610,
+							"texid": 2
+						}
+					],
 					"name": "body_fixed_shiny",
 					"polys": 610,
 					"verts": 350
